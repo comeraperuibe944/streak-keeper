@@ -1,19 +1,19 @@
 {
-  "snapshot_time": "2026-12-03 19:38:01",
+  "snapshot_time": "2026-12-03 22:20:06",
   "date": "2026-12-03",
   "hostname": "instance-20260830-1742",
   "os": "Linux 6.17.0-1020-oracle",
   "architecture": "x86_64",
-  "uptime": "95d 1h 46m",
-  "cpu_usage_percent": 0.0,
-  "ram_used_mb": 697.14,
+  "uptime": "95d 4h 28m",
+  "cpu_usage_percent": 95.0,
+  "ram_used_mb": 707.01,
   "ram_total_mb": 954.01,
-  "ram_percent": 73.1,
+  "ram_percent": 74.1,
   "load_avg_1_5_15m": [
-    0.14,
-    0.13,
-    0.04
+    0.0,
+    0.02,
+    0.0
   ],
-  "session_uuid": "0c641240f0af4a0c",
+  "session_uuid": "2492147f92d44cf9",
   "agent": "StreakKeeper-Daemon"
 }
